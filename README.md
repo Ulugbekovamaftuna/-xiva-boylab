@@ -5,8 +5,7 @@ Bu loyiha Xivaning tarixiy joylari va hunarmandchiligi haqida.
 
 ## Mualliflar
 - Maftuna
-- Sherigimning ismi
-
+- Go‘zaloy
 ## Ishlatilgan branchlar
 - main
 - yangi-bolim
